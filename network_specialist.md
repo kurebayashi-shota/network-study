@@ -317,11 +317,13 @@ UDP・IP・イーサネットの順でカプセル化される
 - OUI+NicID
 
 ## VLAN:IEEE802.1Q
-
+- .1Qと読む
 - ポート:ポートに VLAN 番号を付与
 - タグ:フレームに VLAN 番号を付与
 - CoS:VLAN タグに PCP を埋め込み優先度管理
 - DSCP:WAN でも使える CoS みたいなの
+- ネイティブVLAN : タグなし(デフォルト : VLAN 1)
+- ポート種類 : Access, Trunc
 
 # L1
 
@@ -448,3 +450,29 @@ IntServ セットで使われる
 - MITB 攻撃(Browser)：ブラウザ内にマルウェアが潜んでユーザー操作や通信内容を密かに改ざんする攻撃
 
 ---
+
+# CISCO
+   1. モード
+      - Exec
+         1. ユーザー
+         2. 特権
+      - Configration
+         1. グローバル
+         2. interface
+         3. router
+         4. line
+
+   2. モード変更
+      - ユーザー <-> 特権 : enable <-> disable
+      - 特権 <-> グローバル : configre terminal
+      - 各configrationモード遷移 : interface router line
+   
+   3. 起動純
+      1. 電源ON
+      2. セルフチェック
+      3. IOS起動
+      4. 
+
+   4. その他
+      - ポートの変更 : interfaceモードに切り替えて switchport 
+      - 
